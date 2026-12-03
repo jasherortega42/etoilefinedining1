@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Étoile Fine Dining — a refined dining experience, thoughtfully prepared.">
+  <meta name="theme-color" content="#152820">
+  <title>Étoile Fine Dining | An Evening to Remember</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="Étoile Fine Dining home">
+        <span class="brand-name">Étoile</span>
+        <span class="brand-subtitle">F I N E&nbsp; D I N I N G</span>
+      </a>
+
+      <button class="mobile-menu-toggle" id="mobileMenuToggle"
+        type="button" aria-expanded="false"
+        aria-controls="primaryNav" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#menu">Our Menu</a>
+        <a href="#story">Our Story</a>
+        <a href="#visit">Visit Us</a>
+      </nav>
+
+      <button class="cart-trigger" id="cartTrigger"
+        type="button" aria-label="Open shopping cart">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 4h2l2.1 10.1a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 1.9-1.4L22 8H6"/>
+          <circle cx="10" cy="20" r="1"/>
+          <circle cx="18" cy="20" r="1"/>
+        </svg>
+        <span class="cart-trigger-label">Your Order</span>
+        <span class="cart-count" id="cartCount" aria-live="polite">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="home" aria-labelledby="heroTitle">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="eyebrow hero-eyebrow">
+          <span></span> A CELEBRATION OF GOOD TASTE <span></span>
+        </p>
+        <h1 id="heroTitle">An evening<br><em>to remember.</em></h1>
+        <p class="hero-description">
+          Seasonal ingredients, thoughtful craft, and the pleasure
+          of sharing something exceptional.
+        </p>
+        <a class="button button-gold" href="#menu">
+          Explore the menu <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+      <div class="hero-note">
+        <span class="hero-note-line"></span>
+        <span>CRAFTED WITH CARE · SERVED WITH GRACE</span>
+      </div>
+    </section>
+
+    <section class="welcome-strip" aria-label="Restaurant values">
+      <p><span>✦</span> Thoughtfully sourced</p>
+      <p><span>✦</span> Freshly prepared</p>
+      <p><span>✦</span> Made to be remembered</p>
+    </section>
+
+    <section class="menu-section section-shell" id="menu"
+      aria-labelledby="menuTitle">
+      <div class="section-heading">
+        <p class="eyebrow">THE ÉTOILE COLLECTION</p>
+        <h2 id="menuTitle">A menu worth <em>savouring.</em></h2>
+        <p class="section-intro">
+          Discover our selection of signature plates, prepared
+          with seasonal ingredients and a little imagination.
+        </p>
+      </div>
+
+      <div class="menu-tools">
+        <div class="category-filters" id="categoryFilters"
+          aria-label="Filter menu by category">
+          <button class="filter-button is-active" type="button"
+            data-category="All" aria-pressed="true">All</button>
+          <button class="filter-button" type="button"
+            data-category="Starters" aria-pressed="false">Starters</button>
+          <button class="filter-button" type="button"
+            data-category="Main Courses" aria-pressed="false">Main courses</button>
+          <button class="filter-button" type="button"
+            data-category="Pasta & Rice" aria-pressed="false">Pasta & rice</button>
+          <button class="filter-button" type="button"
+            data-category="Desserts" aria-pressed="false">Desserts</button>
+        </div>
+
+        <!-- MENU SECTION -->
+<section class="menu-section" id="menu">
+
+    <div class="menu-heading">
+        <p class="eyebrow">A Taste of Excellence</p>
+        <h2>Our Menu</h2>
+        <p>
+            Thoughtfully prepared dishes, exceptional ingredients,
+            and flavors worth remembering.
+        </p>
+    </div>
+
+    <!-- MENU FILTERS -->
+    <div class="menu-filters">
+        <button class="active" data-filter="all">All Dishes</button>
+        <button data-filter="starters">Starters</button>
+        <button data-filter="mains">Main Courses</button>
+        <button data-filter="desserts">Desserts</button>
+    </div>
+
+    <!-- FOOD MENU -->
+    <div class="menu-grid">
+
+        <!-- STARTERS -->
+
+        <article class="menu-item" data-category="starters">
+            <img src="burratasalad.jpg" alt="Burrata Salad">
+            <div class="menu-details">
+                <h3>Burrata Salad</h3>
+                <p>Creamy burrata, heirloom tomatoes, fresh basil, and aged balsamic.</p>
+                <span>₱680</span>
+            </div>
+        </article>
+
+        <article class="menu-item" data-category="starters">
+            <img src="frenchonion.jpg" alt="French Onion Soup">
+            <div class="menu-details">
+                <h3>French Onion Soup</h3>
+                <p>Slow-caramelized onions, rich beef consommé, and toasted Gruyère.</p>
+                <span>₱520</span>
+            </div>
+        </article>
+
+        <article class="menu-item" data-category="starters">
+            <img src="prawncocktail.jpg" alt="Prawn Cocktail">
+            <div class="menu-details">
+                <h3>Classic Prawn Cocktail</h3>
+                <p>Chilled prawns, crisp greens, and our signature cocktail sauce.</p>
+                <span>₱850</span>
+            </div>
+        </article>
+
+        <!-- MAIN COURSES -->
+
+        <article class="menu-item" data-category="mains">
+            <img src="beeftenderloin.jpg" alt="Prime Beef Tenderloin">
+            <div class="menu-details">
+                <h3>Prime Beef Tenderloin</h3>
+                <p>Premium tenderloin, seasonal vegetables, and red wine jus.</p>
+                <span>₱1,850</span>
+            </div>
+        </article>
+
+        <article class="menu-item" data-category="mains">
+            <img src="wagyuribeye.jpg" alt="Wagyu Ribeye">
+            <div class="menu-details">
+                <h3>Wagyu Ribeye</h3>
+                <p>Marbled Wagyu beef, roasted garlic, and truffle butter.</p>
+                <span>₱2,200</span>
+            </div>
+        </article>
+
+        <article class="menu-item" data-category="mains">
+            <img src="lambrack.jpg" alt="Herb-Crusted Lamb Rack">
+            <div class="menu-details">
+                <h3>Herb-Crusted Lamb Rack</h3>
+                <p>Roasted lamb, fragrant herbs, and rosemary jus.</p>
+                <span>₱2,350</span>
+            </div>
+        </article>
+
+        <article class="menu-item" data-category="mains">
+            <img src="atlanticsalmon.jpg" alt="Atlantic Salmon">
+            <div class="menu-details">
+                <h3>Atlantic Salmon</h3>
+                <p>Pan-seared salmon, lemon beurre blanc, and seasonal greens.</p>
+                <span>₱1,250</span>
+            </div>
+        </article>
+
+        <article class="menu-item" data-category="mains">
+            <img src="searedscallops.jpg" alt="Seared Scallops">
+            <div class="menu-details">
+                <h3>Seared Scallops</h3>
+                <p>Golden-seared scallops, cauliflower purée, and delicate herbs.</p>
+                <span>₱1,650</span>
+            </div>
+        </article>
+
+        <article class="menu-item" data-category="mains">
+            <img src="lobsterthermidor.jpg" alt="Lobster Thermidor">
+            <div class="menu-details">
+                <h3>Lobster Thermidor</h3>
+                <p>Lobster in a rich creamy sauce, finished with cheese and herbs.</p>
+                <span>₱2,800</span>
+            </div>
+        </article>
+
+        <article class="menu-item" data-category="mains">
+            <img src="roastedduck.jpg" alt="Roasted Duck Breast">
+            <div class="menu-details">
+                <h3>Roasted Duck Breast</h3>
+                <p>Succulent duck, seasonal vegetables, and orange reduction.</p>
+                <span>₱1,750</span>
+            </div>
+        </article>
+
+        <article class="menu-item" data-category="mains">
+            <img src="trufflerisotto.jpg" alt="Truffle Risotto">
+            <div class="menu-details">
+                <h3>Truffle Risotto</h3>
+                <p>Creamy Arborio rice, wild mushrooms, Parmesan, and truffle.</p>
+                <span>₱980</span>
+            </div>
+        </article>
+
+        <article class="menu-item" data-category="mains">
+            <img src="seafoodpaella.jpg" alt="Seafood Paella">
+            <div class="menu-details">
+                <h3>Seafood Paella</h3>
+                <p>Saffron rice, prawns, mussels, squid, and fresh seafood.</p>
+                <span>₱1,680</span>
+            </div>
+        </article>
+
+        <!-- DESSERTS -->
+
+        <article class="menu-item" data-category="desserts">
+            <img src="cremebrulee.jpg" alt="Crème Brûlée">
+            <div class="menu-details">
+                <h3>Crème Brûlée</h3>
+                <p>Silky vanilla custard beneath a delicate caramelized sugar crust.</p>
+                <span>₱450</span>
+            </div>
+        </article>
+
+        <article class="menu-item" data-category="desserts">
+            <img src="chocolatefondant.jpg" alt="Chocolate Fondant">
+            <div class="menu-details">
+                <h3>Chocolate Fondant</h3>
+                <p>Warm chocolate cake with a soft center and vanilla ice cream.</p>
+                <span>₱520</span>
+            </div>
+        </article>
+
+        <article class="menu-item" data-category="desserts">
+            <img src="mangopanna.jpg" alt="Mango Panna Cotta">
+            <div class="menu-details">
+                <h3>Mango Panna Cotta</h3>
+                <p>Delicate vanilla panna cotta with fresh Philippine mango.</p>
+                <span>₱420</span>
+            </div>
+        </article>
+
+    </div>
+
+    <p class="menu-note">
+        Our menu and prices are sample content and may be updated seasonally.
+    </p>
+
+</section>
+
+        <label class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="10.8" cy="10.8" r="6.8"/>
+            <path d="m16 16 5 5"/>
+          </svg>
+          <span class="visually-hidden">Search dishes</span>
+          <input id="menuSearch" type="search"
+            placeholder="Find a dish..." autocomplete="off">
+        </label>
+      </div>
+
+      <p class="results-label" id="resultsLabel" aria-live="polite">
+        Showing all 15 creations
+      </p>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+
+      <div class="empty-menu" id="emptyMenu" hidden>
+        <span aria-hidden="true">✦</span>
+        <h3>No dishes found</h3>
+        <p>Try another search or choose a different category.</p>
+      </div>
+    </section>
+
+    <section class="story-section" id="story">
+      <div class="story-image" role="img"
+        aria-label="Elegant restaurant table setting with warm candlelight"></div>
+      <div class="story-copy">
+        <p class="eyebrow">THE ART OF HOSPITALITY</p>
+        <h2>Good food.<br><em>Beautiful moments.</em></h2>
+        <p>
+          At Étoile, we believe a memorable meal is more than what
+          is on the plate. It is the care in every detail, the warmth
+          of the welcome, and the moments shared around the table.
+        </p>
+        <a class="text-link" href="#visit">
+          Discover Étoile <span aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="visit-section" id="visit">
+      <p class="eyebrow">WE LOOK FORWARD TO WELCOMING YOU</p>
+      <h2>Make room for <em>something special.</em></h2>
+      <p>Browse the menu, build your order, and enjoy a little taste of Étoile.</p>
+      <a class="button button-outline" href="#menu">Browse our menu</a>
+      <p class="demo-note">
+        Student project demonstration · Online ordering is simulated in this website.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#home">
+      <span class="brand-name">Étoile</span>
+      <span class="brand-subtitle">F I N E&nbsp; D I N I N G</span>
+    </a>
+    <p>Thoughtfully prepared. Graciously served.</p>
+    <small>© <span id="currentYear"></span> Étoile Fine Dining. Student project.</small>
+  </footer>
+
+  <!-- Shopping cart drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+
+  <aside class="cart-drawer" id="cartDrawer"
+    aria-labelledby="cartTitle" aria-hidden="true" inert>
+    <div class="drawer-header">
+      <div>
+        <p class="eyebrow">A TABLE OF GOOD THINGS</p>
+        <h2 id="cartTitle">Your <em>selection.</em></h2>
+      </div>
+      <button class="icon-button" id="closeCart"
+        type="button" aria-label="Close cart">×</button>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty">
+        <span aria-hidden="true">✦</span>
+        <h3>Your selection is waiting.</h3>
+        <p>Add a dish from our menu to begin.</p>
+      </div>
+    </div>
+
+    <div class="cart-bottom">
+      <div class="cart-subtotal-row">
+        <span>Subtotal</span>
+        <strong id="cartSubtotal">₱0.00</strong>
+      </div>
+      <p class="cart-delivery-note">
+        Delivery or service fees, if applicable, are not included in this demo.
+      </p>
+      <button class="button button-gold checkout-button"
+        id="checkoutButton" type="button" disabled>
+        Continue to checkout <span aria-hidden="true">→</span>
+      </button>
+      <button class="continue-shopping" id="continueShopping" type="button">
+        Continue browsing
+      </button>
+    </div>
+  </aside>
+
+  <!-- Checkout dialog -->
+  <dialog class="checkout-dialog" id="checkoutDialog"
+    aria-labelledby="checkoutTitle">
+    <div class="dialog-header">
+      <div>
+        <p class="eyebrow">THE FINAL DETAIL</p>
+        <h2 id="checkoutTitle">Complete your <em>order.</em></h2>
+      </div>
+      <button class="icon-button" id="closeCheckout"
+        type="button" aria-label="Close checkout">×</button>
+    </div>
+
+    <form id="checkoutForm" class="checkout-form">
+      <p class="form-intro">
+        Enter the details below to create a sample order.
+        No payment will be collected.
+      </p>
+
+      <label for="customerName">Full name</label>
+      <input id="customerName" name="customerName" type="text"
+        minlength="2" maxlength="60" autocomplete="name"
+        placeholder="Your name" required>
+
+      <label for="customerEmail">Email address</label>
+      <input id="customerEmail" name="customerEmail" type="email"
+        maxlength="100" autocomplete="email"
+        placeholder="you@example.com" required>
+
+      <label for="customerPhone">Contact number</label>
+      <input id="customerPhone" name="customerPhone" type="tel"
+        minlength="7" maxlength="20"
+        pattern="[0-9+() .-]{7,20}" autocomplete="tel"
+        placeholder="e.g. 0917 123 4567" required>
+
+      <label for="orderType">Order preference</label>
+      <select id="orderType" name="orderType" required>
+        <option value="Pickup">Pickup</option>
+        <option value="Dine-in">Dine-in</option>
+        <option value="Delivery">Delivery (demo only)</option>
+      </select>
+
+      <label for="orderNotes">
+        Special requests <span>(optional)</span>
+      </label>
+      <textarea id="orderNotes" name="orderNotes"
+        rows="3" maxlength="250"
+        placeholder="Allergies or other notes"></textarea>
+
+      <div class="checkout-total">
+        <span>Order total</span>
+        <strong id="checkoutTotal">₱0.00</strong>
+      </div>
+
+      <button class="button button-gold checkout-submit" type="submit">
+        Place sample order <span aria-hidden="true">→</span>
+      </button>
+      <p class="privacy-note">
+        Demo only: your details and order are saved in this browser's local storage.
+      </p>
+    </form>
+
+    <section class="order-success" id="orderSuccess"
+      hidden aria-live="polite">
+      <span class="success-mark" aria-hidden="true">✓</span>
+      <p class="eyebrow">ORDER CREATED</p>
+      <h3>Thank you for choosing Étoile.</h3>
+      <p>Your sample order number is <strong id="successOrderNumber"></strong>.</p>
+      <p class="success-detail">
+        This is a front-end demonstration. No restaurant received
+        this order and no payment was processed.
+      </p>
+      <button class="button button-gold" id="finishOrder" type="button">
+        Return to the menu
+      </button>
+    </section>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
